@@ -1,3 +1,0 @@
-// mapper88 module
-// Auto-generated placeholder file for Nebula Core project
-// TODO: implement mapper88 logic
