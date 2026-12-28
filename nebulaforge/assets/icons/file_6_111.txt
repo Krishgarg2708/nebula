@@ -1,0 +1,3 @@
+// glow-pulse module note 111
+status: ok
+ref: 9156
