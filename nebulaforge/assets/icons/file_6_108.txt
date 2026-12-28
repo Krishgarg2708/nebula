@@ -1,0 +1,3 @@
+// echo-vector module note 108
+status: ok
+ref: 3249
