@@ -1,0 +1,3 @@
+// cipher-haze module note 105
+status: ok
+ref: 7043
