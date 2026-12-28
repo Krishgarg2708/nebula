@@ -1,0 +1,3 @@
+// haze-drift module note 11
+status: pending
+ref: 2685
