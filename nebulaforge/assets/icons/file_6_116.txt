@@ -1,0 +1,3 @@
+// vector-echo module note 116
+status: pending
+ref: 9864
