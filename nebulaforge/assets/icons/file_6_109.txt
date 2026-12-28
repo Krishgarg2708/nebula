@@ -1,0 +1,3 @@
+// haze-quartz module note 109
+status: ok
+ref: 1858
