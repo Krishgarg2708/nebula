@@ -1,0 +1,3 @@
+// nebula-vector module note 118
+status: ok
+ref: 3552
