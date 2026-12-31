@@ -1,3 +1,0 @@
-// spark-grove module note 1
-status: todo
-ref: 2983
